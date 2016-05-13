@@ -2,7 +2,7 @@
 
 | Series | [STM32F7](http://www2.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f7-series.html) | [LPC4300 Cortex-M4/M0](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc-low-power-cortex-m4-mcus/lpc4300-cortex-m4-m0-mcus) | [Cypress PSoC® 5LP](http://www.cypress.com/products/32-bit-arm-cortex-m3-psoc-5lp)  |
 | ----------- |---------------|-----------------------------| --------------------------|
-| Interesting model | [STM32F767VIT6](http://www2.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f7-series/stm32f7x7/stm32f767vi.html) | [LPC4337JBD144E](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc-low-power-cortex-m4-mcus/lpc4300-cortex-m4-m0-mcus/32-bit-arm-cortex-m4-m0-mcu-up-to-1-mb-flash-and-136-kb-sram-ethernet-two-high-speed-usb-lcd-emc) | [CY8C5488AXI-LP120](http://www.cypress.com/part/cy8c5488axi-lp120)  |
+| Interesting part | [STM32F767VIT6](http://www2.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f7-series/stm32f7x7/stm32f767vi.html) | [LPC4337JBD144E](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/lpc-cortex-m-mcus/lpc-low-power-cortex-m4-mcus/lpc4300-cortex-m4-m0-mcus/32-bit-arm-cortex-m4-m0-mcu-up-to-1-mb-flash-and-136-kb-sram-ethernet-two-high-speed-usb-lcd-emc) | [CY8C5488AXI-LP120](http://www.cypress.com/part/cy8c5488axi-lp120)  |
 | CPU @ max freq | Cortex-M7 @ 216 MHz | Cortex-M4 + Cortex-M0 both @ 204 MHz| Cortex-M3 @ 80 MHz |
 | Flash | 2048 KB | 1024 KB | 256 KB | 
 | RAM | 512 KB (see datasheet for organisation) | 136 KB (up to 282 KB in flash-less parts) | 64 KB  | 
