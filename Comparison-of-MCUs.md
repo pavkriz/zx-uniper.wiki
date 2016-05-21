@@ -6,7 +6,7 @@
 | CPU @ max freq | Cortex-M7 @ 216 MHz | Cortex-M4 + Cortex-M0 both @ 204 MHz| Cortex-M3 @ 80 MHz |
 | Flash | 2048 KB | 1024 KB | 256 KB | 
 | RAM | 512 KB (see datasheet for organisation) | 136 KB (up to 282 KB in flash-less parts) | 64 KB  | 
-| LCD (VGA) controller | yes (up to 1024x768) | no (available only in BGA packages,  up to 1024x768), probably may be implemented in SGPIO but never seen | no (only LCD segment glass griver) | 
+| LCD (VGA) controller | yes (up to 1024x768) | no (available only in LQFP208 or BGA packages,  up to 1024x768), probably may be implemented in SGPIO but never seen | no (only LCD segment glass griver) | 
 | USB | 2x (HS + FS host/device/OTG) | 2x (HS host/device + FS host/device/OTG) | FS (?) |
 | Boot from USB | yes | yes | ? |
 | Smallest DIY-friendly packages  | TQFP100   | TQFP144   |  TQFP100  |
