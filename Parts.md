@@ -1,0 +1,2 @@
+* [2pcs QFP/EQFP/TQFP/LQFP 80P to 100P SMT to DIP Adapter PCB Board Converter F17](http://www.ebay.com/itm/181301047817)
+* [10pcs 2.54mm 2x13 26pin Double Row Female stackable Straight Header socket Strip](http://www.ebay.com/itm/281394601961)
