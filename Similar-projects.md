@@ -6,7 +6,9 @@
 ## Gameboy 
 * stm32 
 
-## Sharp unicard
+## Sharp MZ UNICARD
+* http://dzi.n.cz/8bit/mzuni/
+* http://dzi.n.cz/8bit/mzuni3b/
 
 ## Atari Beaglebone Expansion
 * BB PRUs
@@ -15,6 +17,10 @@
 
 ## Wolf – Gameboy cartridge with co-processor
 http://www.happydaze.se/wolf/
+
+## M4 Board - WiFi + SD card for Amstrad CPC
+* http://www.cpcwiki.eu/index.php/M4_Board 
+* http://www.spinpoint.org/2016/05/06/m4-board-retrofun-8-bit-amstrad-cpc-wifi/
 
 # Universal / multipurpose peripherals for ZX Spectrum
 
