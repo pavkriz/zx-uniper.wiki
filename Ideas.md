@@ -1,5 +1,6 @@
 ## Features
 * Emulate any disk (DivIDE,...) via USB Mass Storage (flash drive)
+* Emulate any disk (DivIDE,...) via microSD card
 * Emulate any joystick type (Kempston, Sinclair) via 9-pin DSUB joystick
 * Emulate any joystick type (Kempston, Sinclair) via USB joystick/gamepad
 * Emulate any mouse type (Kempston, A-Mouse,...) via USB mouse
