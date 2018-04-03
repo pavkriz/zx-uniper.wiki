@@ -24,6 +24,7 @@ http://www.happydaze.se/wolf/
 
 ## Atari XL/XE UnoCart
 * https://github.com/robinhedwards/UnoCart
+* C active loop, IRQs disabled
 
 # Universal / multipurpose peripherals for ZX Spectrum
 
